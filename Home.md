@@ -6,7 +6,7 @@
 
 ## Pitch
 
-> VMCM est une plateforme de tissage de liens sociaux favorisant l’échange, les rencontres intergénérationnelles autour d’un repas gratuit organisé en France ou à l'étranger.
+> VMCM est une plateforme de tissage de liens sociaux favorisant l’échange, les rencontres intergénérationnelles autour d’un repas gratuit organisé en France ou à l'étranger. Le principe du service est que ses utilisateurs diffusent des invitations publiques à destination d’autres utilisateurs afin de partager un petit déjeuner/déjeuner, goûter, apéro ou dîner. 
 
 ## Project-Resources
 
