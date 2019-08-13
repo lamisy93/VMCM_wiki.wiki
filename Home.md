@@ -14,7 +14,7 @@
 
 ## Personae
 
-***
+> La cible première de VMCM sont les jeunes de 18 à 30 ans, dépendant aux écrans, soit détachés de la réalité et/ou éloignés de la famille, sans ou avec peu de fréquentations. L’appli vise également des personnes moins jeunes, seules, dans le besoin, des familles, personnes âgées, touristes...à la recherche d’expériences nouvelles, souhaitant partager des bons moments avec autrui, découvrir ou faire découvrir des plats culinaires, des recettes.
 
 ## Main Features
 ***
