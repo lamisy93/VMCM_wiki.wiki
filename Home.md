@@ -1,4 +1,4 @@
-# **VMCM** - ## Viens Manger Chez Moi !
+# **VMCM** - Viens Manger Chez Moi !
 
 ***
 
